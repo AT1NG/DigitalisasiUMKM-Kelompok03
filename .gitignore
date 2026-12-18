@@ -1,0 +1,23 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+
+# Android
+*.iml
+local.properties
+.gradle/
+**/android/app/debug
+**/android/app/release
+
+# IDE
+.idea/
+.vscode/
+
+# Rahasia
+.env
+*.keystore
+*.jks
